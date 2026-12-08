@@ -115,6 +115,7 @@ struct bsdtar {
 #define	OPTFLAG_MAC_METADATA	(0x00400000)	/* --mac-metadata */
 #define	OPTFLAG_NO_READ_SPARSE	(0x00800000)    /* --no-read-sparse */
 #define	OPTFLAG_READ_SPARSE		(0x01000000)    /* --read-sparse */
+#define	OPTFLAG_SANDBOX		(0x02000000)	/* --sandbox */
 
 /* Fake short equivalents for long options that otherwise lack them. */
 enum {
@@ -169,6 +170,7 @@ enum {
 	OPTION_POSIX,
 	OPTION_READ_SPARSE,
 	OPTION_SAFE_WRITES,
+	OPTION_SANDBOX,
 	OPTION_SAME_OWNER,
 	OPTION_STRIP_COMPONENTS,
 	OPTION_TOTALS,
@@ -191,6 +193,7 @@ void	edit_mtime(struct bsdtar *, struct archive_entry *);
 int	need_report(void);
 int	pathcmp(const char *a, const char *b);
 void	safe_fputs(const char * ARCHIVE_RESTRICT s, FILE * ARCHIVE_RESTRICT);
+void	sandbox_enter(char mode);
 void	set_chdir(struct bsdtar *, const char *newdir);
 void	tar_mode_c(struct bsdtar *bsdtar);
 void	tar_mode_r(struct bsdtar *bsdtar);

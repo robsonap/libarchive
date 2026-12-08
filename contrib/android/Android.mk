@@ -170,6 +170,7 @@ bsdtar_src_files := tar/bsdtar.c \
 					tar/cmdline.c \
 					tar/creation_set.c \
 					tar/read.c \
+					tar/sandbox.c \
 					tar/subst.c \
 					tar/util.c \
 					tar/write.c

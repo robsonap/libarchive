@@ -226,6 +226,9 @@ read_archive(struct bsdtar *bsdtar, char mode, struct archive *writer)
 #endif
 	}
 
+	if (bsdtar->flags & OPTFLAG_SANDBOX)
+		sandbox_enter(mode);
+
 #if defined(_WIN32) && !defined(__CYGWIN__)
 	if (mode == 'x' && (bsdtar->flags & OPTFLAG_STDOUT)) {
 		_setmode(1, _O_BINARY);

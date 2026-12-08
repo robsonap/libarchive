@@ -15,6 +15,7 @@ IF(ENABLE_TAR)
     cmdline.c
     creation_set.c
     read.c
+    sandbox.c
     subst.c
     util.c
     write.c

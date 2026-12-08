@@ -755,6 +755,9 @@ main(int argc, char **argv)
 		case OPTION_SAFE_WRITES:
 			bsdtar->extract_flags |= ARCHIVE_EXTRACT_SAFE_WRITES;
 			break;
+		case OPTION_SANDBOX:
+			bsdtar->flags |= OPTFLAG_SANDBOX;
+			break;
 		case OPTION_SAME_OWNER: /* GNU tar */
 			bsdtar->extract_flags |= ARCHIVE_EXTRACT_OWNER;
 			break;
@@ -898,6 +901,8 @@ main(int argc, char **argv)
 		only_mode(bsdtar, "--one-file-system", "cru");
 	if (bsdtar->flags & OPTFLAG_FAST_READ)
 		only_mode(bsdtar, "--fast-read", "xt");
+	if (bsdtar->flags & OPTFLAG_SANDBOX)
+		only_mode(bsdtar, "--sandbox", "xt");
 	if (bsdtar->extract_flags & ARCHIVE_EXTRACT_HFS_COMPRESSION_FORCED)
 		only_mode(bsdtar, "--hfsCompression", "x");
 	if (bsdtar->extract_flags & ARCHIVE_EXTRACT_NO_HFS_COMPRESSION)

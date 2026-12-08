@@ -833,6 +833,9 @@ typedef uint64_t uintmax_t;
 /* Define to 1 if you have the <linux/fs.h> header file. */
 #cmakedefine HAVE_LINUX_FS_H 1
 
+/* Define to 1 if you have the <linux/landlock.h> header file. */
+#cmakedefine HAVE_LINUX_LANDLOCK_H 1
+
 /* Define to 1 if you have the <linux/magic.h> header file. */
 #cmakedefine HAVE_LINUX_MAGIC_H 1
 

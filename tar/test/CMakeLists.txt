@@ -73,6 +73,7 @@ IF(ENABLE_TAR AND ENABLE_TEST)
     test_option_q.c
     test_option_r.c
     test_option_s.c
+    test_option_sandbox.c
     test_option_safe_writes.c
     test_option_stdout_size_exceeds_declared.c
     test_option_uid_uname.c

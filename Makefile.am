@@ -1386,6 +1386,7 @@ bsdtar_SOURCES= \
 	tar/cmdline.c \
 	tar/creation_set.c \
 	tar/read.c \
+	tar/sandbox.c \
 	tar/subst.c \
 	tar/util.c \
 	tar/write.c
@@ -1509,6 +1510,7 @@ bsdtar_test_SOURCES= \
 	tar/test/test_option_q.c \
 	tar/test/test_option_r.c \
 	tar/test/test_option_s.c \
+	tar/test/test_option_sandbox.c \
 	tar/test/test_option_safe_writes.c \
 	tar/test/test_option_stdout_size_exceeds_declared.c \
 	tar/test/test_option_uid_uname.c \

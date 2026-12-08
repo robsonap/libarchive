@@ -361,7 +361,7 @@ AS_VAR_IF([ac_cv_have_decl_EXT2_IOC_GETFLAGS], [yes],
 
 AC_CHECK_HEADERS(m4_flatten([
 	inttypes.h io.h langinfo.h limits.h
-	linux/fiemap.h linux/fs.h linux/magic.h linux/types.h
+	linux/fiemap.h linux/fs.h linux/landlock.h linux/magic.h linux/types.h
 ]))
 
 AC_CACHE_CHECK([whether FS_IOC_GETFLAGS is usable],

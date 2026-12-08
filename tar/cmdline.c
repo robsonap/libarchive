@@ -134,6 +134,7 @@ static const struct bsdtar_option {
 	{ "read-full-blocks",	  0, 'B' },
 	{ "read-sparse",	  0, OPTION_READ_SPARSE },
 	{ "safe-writes",	  0, OPTION_SAFE_WRITES },
+	{ "sandbox",		  0, OPTION_SANDBOX },
 	{ "same-owner",	          0, OPTION_SAME_OWNER },
 	{ "same-permissions",     0, 'p' },
 	{ "strip-components",	  1, OPTION_STRIP_COMPONENTS },

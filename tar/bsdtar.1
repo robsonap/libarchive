@@ -928,6 +928,29 @@ name atomically using
 .Xr rename 2 .
 This guarantees that an application accessing the file, will either see
 the old contents or the new contents at all times.
+.It Fl Fl sandbox
+(x and t modes only)
+After the archive has been opened and any
+.Fl C
+options processed, ask the operating system to stop
+.Nm
+from changing anything outside the current directory.
+In x mode, files can then only be created, changed or removed beneath
+the current directory; in t mode, nothing can be written.
+In both modes,
+.Nm
+can no longer run other programs or make network connections.
+Files can still be read.
+This backs up the checks that
+.Nm
+already makes on the names in the archive.
+It also means that, with
+.Fl P ,
+entries outside the current directory are not extracted.
+On Linux this uses Landlock, which needs Linux 5.19 or later.
+If the sandbox can't be set up,
+.Nm
+exits with an error.
 .It Fl Fl same-owner
 (x mode only)
 Extract owner and group IDs.
